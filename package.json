@@ -1,0 +1,13 @@
+{
+  "name": "free-ffxiv-starter-kit",
+  "version": "1.0.0",
+  "description": "Printable Markdown + HTML starter kit for new FFXIV players. Produced by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

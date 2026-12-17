@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free FFXIV Starter Kit — Asdale Dynamics, LLC</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #555555;
+    --line: #cccccc;
+    --accent: #8b5cf6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #fafafa;
+  }
+  .kit-max { max-width: 800px; margin: 0 auto; padding: 32px 24px; }
+  header {
+    border-bottom: 4px solid var(--accent);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  h1 { font-size: 26px; margin: 0 0 4px 0; color: var(--ink); }
+  .subtitle { color: var(--muted); font-size: 15px; margin: 0; }
+  .credit {
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 8px;
+  }
+  .kit-section { margin-bottom: 40px; page-break-inside: avoid; }
+  h2 { font-size: 20px; border-bottom: 2px solid var(--line); padding-bottom: 6px; margin: 24px 0 14px 0; }
+  h3 { font-size: 16px; margin: 18px 0 8px 0; color: var(--accent); }
+  p { margin: 0 0 12px 0; }
+  ul, ol { margin: 4px 0 14px 0; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 8px 10px;
+    text-align: left;
+  }
+  th { background: #f0f0f0; color: var(--ink); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #eee; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+  pre { background: #eee; padding: 12px; border-radius: 6px; overflow-x: auto; margin: 10px 0 16px 0; }
+  .footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .nav {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .nav a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  .nav a:hover { text-decoration: underline; }
+
+  /* Print styles */
+  @media print {
+    body { background: #fff; color: #000; }
+    .kit-max { padding: 0; max-width: 100%; }
+    .kit-section { page-break-inside: auto; }
+    h2, h3 { page-break-after: avoid; }
+    a { color: #000; text-decoration: none; }
+    .nav, .footer { display: none; }
+    header { border-bottom: 2px solid #000; padding-bottom: 8px; margin-bottom: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="kit-max">
+<header>
+  <h1>Free FFXIV Starter Kit</h1>
+  <p class="subtitle">Job Basics &bull; Duty Checklist &bull; Gear Log &bull; Macro List</p>
+  <p class="credit">Fan-made guide for new Final Fantasy XIV players.<br>
+  Produced by <strong>Asdale Dynamics, LLC</strong> &mdash; beginner-friendly guides, plain English, step by step.<br>
+  No game assets. No official Square Enix material.</p>
+</header>
+
+<nav class="nav">
+  <a href="#job-basics">Job Basics</a>
+  <a href="#duty-checklist">Duty Checklist</a>
+  <a href="#gear-log">Gear Log</a>
+  <a href="#macro-list">Macro List</a>
+</nav>
+
+<section class="kit-section" id="job-basics">
+  <h2>White Mage Basics</h2>
+  <p>White Mage (WHM) is a healer: your job is to keep your party alive. A full party has one tank, one healer, and two damage dealers. The tank pulls enemies; damage dealers kill them; you keep everyone's HP above zero.</p>
+  <p>You do not need to top everyone to 100 percent all the time. Overhealing wastes MP. Keep everyone above a safe threshold so one big attack cannot knock them out.</p>
+
+  <h3>GCD Heals</h3>
+  <ul>
+    <li><strong>Cure I</strong> &mdash; Cheap, fast single-target heal for minor damage.</li>
+    <li><strong>Cure II</strong> &mdash; Stronger single-target heal. Your main tank heal.</li>
+    <li><strong>Cure III</strong> &mdash; Expensive AoE heal in a circle around you. Use when the whole party is hurt.</li>
+    <li><strong>Medica II</strong> &mdash; Places a healing circle on the ground; allies standing in it heal over time.</li>
+    <li><strong>Regen</strong> &mdash; Heal-over-time on one target. Good on the tank between big hits.</li>
+  </ul>
+
+  <h3>Off-GCD Actions</h3>
+  <ul>
+    <li><strong>Divine Benison</strong> &mdash; Small shield on one target, no MP cost. Use often on the tank.</li>
+    <li><strong>Assize</strong> &mdash; Damages enemies, heals allies, restores MP. Best MP-management button.</li>
+    <li><strong>Temperance</strong> &mdash; Reduces party damage taken and boosts your healing briefly.</li>
+    <li><strong>Plenary Indulgence</strong> &mdash; Makes your next few GCD heals stronger.</li>
+    <li><strong>Benediction</strong> &mdash; Instantly restores one ally to full HP. Long cooldown. Save for emergencies.</li>
+    <li><strong>Lucid Dreaming</strong> &mdash; Restores MP over time. Use on cooldown.</li>
+    <li><strong>Surecast</strong> &mdash; Prevents spell interruption from knockbacks.</li>
+  </ul>
+
+  <h3>Healing Lily Gauge</h3>
+  <p>Casting certain GCD heals builds Lily charges. Spend them on Afflatus heals: <strong>Afflatus Rapture</strong> (AoE heal), <strong>Afflatus Solace</strong> (strong single-target heal, no MP cost), or <strong>Afflatus Misery</strong> (damage, rarely needed). Spend Lilies freely &mdash; holding them gives no bonus.</p>
+
+  <h3>MP Management</h3>
+  <ul>
+    <li>Cast <strong>Lucid Dreaming</strong> regularly.</li>
+    <li>Use <strong>Assize</strong> on cooldown.</li>
+    <li>Prefer <strong>Cure I</strong> for small damage.</li>
+    <li>Use <strong>Divine Benison</strong> (free) to absorb small hits.</li>
+  </ul>
+
+  <h3>Simple Healing Priority</h3>
+  <ol>
+    <li>Someone near death? Use Cure II, Afflatus Solace, or Benediction.</li>
+    <li>Whole party hurt? Use Medica II or Cure III.</li>
+    <li>Tank taking steady damage? Cure II plus Regen.</li>
+    <li>Everyone healthy? Divine Benison on the tank, Lucid Dreaming if MP is below half, or wait.</li>
+  </ol>
+
+  <h3>Role Actions</h3>
+  <p><strong>Sprint</strong>, <strong>Swiftcast</strong> (instant next spell), <strong>Raise</strong> (revive a fallen ally when safe), and cleanse actions.</p>
+
+  <h3>Common Mistakes</h3>
+  <ul>
+    <li>Overhealing and running out of MP.</li>
+    <li>Running ahead of the tank and pulling enemies.</li>
+    <li>Forgetting to Raise fallen allies when safe.</li>
+    <li>Standing in red circles on the ground.</li>
+  </ul>
+</section>
+
+<section class="kit-section" id="duty-checklist">
+  <h2>Duty Checklist</h2>
+  <p>A duty is instanced group content (dungeons, trials, raids) entered through the Duty Finder.</p>
+
+  <h3>Before You Queue</h3>
+  <ul>
+    <li>Meet the duty's minimum level. Above the maximum means you are synced down.</li>
+    <li>Weapon within 5&ndash;10 levels of your character level.</li>
+    <li>No broken (red durability) gear. Repair at an NPC first.</li>
+    <li>No empty equipment slots.</li>
+    <li>Watch required story cutscenes; story dungeons are quest-locked.</li>
+    <li>Stock food, potions, and ethers.</li>
+    <li>Place duty actions (Raise, cleanse) on your hotbar.</li>
+  </ul>
+
+  <h3>When the Duty Pops</h3>
+  <ul>
+    <li>Click Ready before the timer ends.</li>
+    <li>Check the party list: one tank, one healer (you), two damage dealers.</li>
+    <li>Read the duty guide if shown.</li>
+  </ul>
+
+  <h3>During the Duty</h3>
+  <table>
+    <tr><th>Role</th><th>Job</th></tr>
+    <tr><td>Tank</td><td>Pulls enemies, holds aggro, uses damage-reduction cooldowns.</td></tr>
+    <tr><td>Healer (you)</td><td>Keep tank above ~70% HP. Cure II on single targets, Cure III/Medica II for party damage. Keep Lucid Dreaming and Assize on cooldown. Raise fallen allies when safe.</td></tr>
+    <tr><td>Damage dealers</td><td>Kill marked targets, avoid red ground markers.</td></tr>
+  </table>
+
+  <h3>Boss Fights</h3>
+  <p>Move out of red circles before timers end. Step aside for line markers. Top up the party after big attacks. Use Temperance before predictable party-wide damage, Plenary Indulgence after.</p>
+
+  <h3>After the Duty</h3>
+  <ul>
+    <li>Roll Need on healer gear you can use, Greed on everything else.</li>
+    <li>Collect tomestones from the duty rewards.</li>
+    <li>Repair gear; update your Gear Log with new item levels.</li>
+  </ul>
+
+  <h3>Roulette Types</h3>
+  <ul>
+    <li><strong>Leveling Roulette</strong> &mdash; random level-appropriate dungeon.</li>
+    <li><strong>Main Story Roulette</strong> &mdash; random story dungeon.</li>
+    <li><strong>Level 50/60/70/80/90 Roulette</strong> &mdash; random dungeon from that tier.</li>
+  </ul>
+</section>
+
+<section class="kit-section" id="gear-log">
+  <h2>Gear Log</h2>
+  <p>Item level (ilvl) is the main number. Higher generally means stronger. Each job has a primary stat; for White Mage it is Intelligence.</p>
+  <p>Gear sources: quest rewards, dungeon drops, tomestone vendors, crafted gear (Market Board). Materia can be ignored while leveling.</p>
+  <p>Upgrade when a drop has higher ilvl, your weapon is 10+ levels behind you, or a duty warns your average ilvl is low. Repair broken gear at NPCs (hammer icon on map).</p>
+
+  <table>
+    <tr><th>Slot</th><th>Item Name</th><th>Item Level</th><th>Primary Stat</th><th>Source</th><th>Date</th></tr>
+    <tr><td>Main Hand</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Off Hand</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Head</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Body</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Hands</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Legs</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Feet</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Earrings</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Necklace</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Bracelets</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Right Ring</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Left Ring</td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <p class="credit" style="font-size:12px">Example: Main Hand &mdash; Oak Cane &mdash; ilvl 15 &mdash; Intelligence &mdash; Quest reward</p>
+</section>
+
+<section class="kit-section" id="macro-list">
+  <h2>Macro List</h2>
+  <p>Macros are optional but helpful. Create them in the Macro Palette, then drag to your hotbar.</p>
+  <pre>/mmerror off
+/target &lt;pt1&gt;
+/ac "Cure II" &lt;t&gt;</pre>
+<p class="credit" style="font-size:12px">Target the tank and cast Cure II.</p>
+
+  <h3>Starter Macros</h3>
+  <table>
+    <tr><th>Macro</th><th>Commands</th></tr>
+    <tr><td>Target tank</td><td>/target &lt;pt1&gt;</td></tr>
+    <tr><td>Target yourself</td><td>/target &lt;me&gt;</td></tr>
+    <tr><td>Focus tank</td><td>/focus &lt;pt1&gt;</td></tr>
+    <tr><td>Heal tank</td><td>/mmerror off<br>/target &lt;pt1&gt;<br>/ac "Cure II" &lt;t&gt;</td></tr>
+    <tr><td>Raise announce</td><td>/mmerror off<br>/p Raising &lt;t&gt;!<br>/ac "Raise" &lt;t&gt;</td></tr>
+    <tr><td>Limit Break announce</td><td>/p Limit Break incoming!<br>/ac "White Wind" &lt;t&gt;</td></tr>
+    <tr><td>Raid marker 1</td><td>/marker add 1 &lt;t&gt;</td></tr>
+    <tr><td>Emote</td><td>/e Ready to heal!</td></tr>
+  </table>
+
+  <p>Avoid combo macros and "do everything" healing macros &mdash; FFXIV macros cannot judge HP bars intelligently. Heal manually first.</p>
+</section>
+
+<div class="footer">
+  Free FFXIV Starter Kit &mdash; fan-made, printable, free of game assets.<br>
+  Produced by Asdale Dynamics, LLC. Not affiliated with Square Enix.
+</div>
+</div>
+</body>
+</html>
